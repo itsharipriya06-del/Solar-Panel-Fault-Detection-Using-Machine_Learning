@@ -1,0 +1,17 @@
+:root { --cell:#14315c; --busbar:#c9d3e0; --sun:#f2b21b; --ok:#176b45; --bad:#a82a1f; }
+* { box-sizing: border-box; }
+body { margin:0; min-height:100vh; display:grid; place-items:center; padding:16px;
+  font-family:"Segoe UI", system-ui, sans-serif; color:var(--cell);
+  background: repeating-linear-gradient(90deg, transparent 0 79px, #ffffff30 79px 80px),
+              repeating-linear-gradient(0deg, transparent 0 79px, #ffffff30 79px 80px), var(--cell); }
+main { width:100%; max-width:420px; background:#fff; padding:28px; border-top:8px solid var(--sun); }
+h1 { margin:0; font-size:1.6rem; }
+label { display:block; margin-top:16px; font-weight:600; }
+input { display:block; width:100%; margin-top:4px; padding:10px; font:inherit; border:1px solid var(--busbar); }
+small { font-weight:400; color:#546480; }
+button { width:100%; margin-top:20px; padding:12px; font:inherit; font-weight:700; border:0;
+  background:var(--sun); color:var(--cell); cursor:pointer; }
+input:focus-visible, button:focus-visible { outline:3px solid var(--cell); outline-offset:2px; }
+#result:not(:empty) { margin-top:16px; padding:14px; border-left:6px solid; background:#f3f5f9; }
+#result.Normal { color:var(--ok); } #result.Fault, #result.error { color:var(--bad); }
+footer { margin-top:20px; font-size:.85rem; color:#546480; }

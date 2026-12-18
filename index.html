@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solar panel condition check</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Solar panel condition check</h1>
+  <p>Enter one set of readings from the panel.</p>
+  <form id="form">
+    <label>Irradiance (W/m²)<input name="Irradiance_W_m2" type="number" step="any" min="0" required><small></small></label>
+    <label>Power output (kW)<input name="Power_kW" type="number" step="any" min="0" required><small></small></label>
+    <label>Temperature (°C)<input name="Temperature_C" type="number" step="any" min="0" required><small></small></label>
+    <button>Check panel</button>
+  </form>
+  <div id="result" role="status"></div>
+  <footer id="info"></footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
